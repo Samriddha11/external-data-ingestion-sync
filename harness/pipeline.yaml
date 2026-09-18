@@ -309,8 +309,8 @@ pipeline:
                         value: validation_summary
                   timeout: 30m
           environment:
-            environmentRef: local
+            environmentRef: YOUR_K8S_ENVIRONMENT
             deployToAll: false
             infrastructureDefinitions:
-              - identifier: local
+              - identifier: YOUR_K8S_INFRASTRUCTURE
         tags: {}
