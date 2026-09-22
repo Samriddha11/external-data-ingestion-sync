@@ -37,9 +37,6 @@ trigger:
         - name: use_sample
           type: String
           value: "false"
-        - name: repo_object_prefix_s3
-          type: String
-          value: s3://YOUR-BUCKET/external-data-sync-job
         - name: object_uri_s3
           type: String
           value: s3://YOUR-BUCKET/incoming/monthly-snowflake.csv
