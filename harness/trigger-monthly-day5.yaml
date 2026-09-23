@@ -1,6 +1,7 @@
-# Cron: 06:00 UTC on day 5 of every month (11:30 AM IST).
+# Cron: 06:00 UTC on day 5 of every month.
 # Harness evaluates UNIX cron in UTC unless timezone FF is enabled on your account.
 # UI: Pipeline Studio → Triggers → New Trigger → Cron → paste or import this file.
+# Replace YOUR_* placeholders before import.
 trigger:
   name: CACM External Cost Monthly Day 5
   identifier: cacm_external_cost_monthly_day5

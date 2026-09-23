@@ -3,7 +3,7 @@
 #
 # Minimal curl:
 #   curl -X POST "$WEBHOOK_URL" -H 'Content-Type: application/json' \
-#     -d '{"object_uri_s3":"s3://YOUR-BUCKET/Example-Vendor-Snowflake-July-2026.csv"}'
+#     -d '{"object_uri_s3":"s3://YOUR-BUCKET/path/monthly.csv"}'
 #
 # Optional JSON fields: invoice_period, validate_only, provider_type, derive_invoice_period_from_csv
 # Secret/region refs use pipeline defaults unless overridden in inputYaml below.
@@ -53,7 +53,7 @@ trigger:
         - name: git_branch
           type: String
           value: main
-        # Optional overrides (defaults match demo secrets / eu-north-1):
+        # Optional overrides (defaults match suggested secret ids / us-east-1):
         # - name: harness_api_key_secret
         #   type: String
         #   value: harness_ccm_api_key
@@ -68,4 +68,4 @@ trigger:
         #   value: account.aws_session_token
         # - name: aws_default_region
         #   type: String
-        #   value: eu-north-1
+        #   value: us-east-1

@@ -90,7 +90,7 @@ pipeline:
       type: String
       description: HTTPS Git URL for external-data-ingestion-sync (cloned on the K8s delegate)
       required: false
-      value: <+input>.default(https://github.com/Samriddha11/external-data-ingestion-sync.git)
+      value: <+input>.default(https://github.com/YOUR_ORG/external-data-ingestion-sync.git)
     - name: git_branch
       type: String
       description: Branch to clone
@@ -125,7 +125,7 @@ pipeline:
       type: String
       description: AWS region for S3 (must match the bucket region)
       required: false
-      value: <+input>.default(eu-north-1)
+      value: <+input>.default(us-east-1)
     - name: gcp_sa_json_secret
       type: String
       description: "Harness secret id for GCP service-account JSON (leave empty to use delegate ADC / workload identity)"
@@ -749,7 +749,7 @@ pipeline:
                           if [ -z "$REPO" ] || [ ! -f "$REPO/cacm_external_ingest/cli.py" ]; then
                             echo "external-data-ingestion-sync code not found on this K8s delegate."
                             echo "Use ONE of:"
-                            echo "  • git_repo_url (default: https://github.com/Samriddha11/external-data-ingestion-sync.git)"
+                            echo "  • git_repo_url (default: https://github.com/YOUR_ORG/external-data-ingestion-sync.git)"
                             echo "  • repo_object_prefix_* (S3/GCS/Azure copy of the repo)"
                             echo "  • repo_path (only if code is baked into the delegate image)"
                             exit 1

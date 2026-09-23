@@ -9,3 +9,5 @@ validation_report.json
 !examples/sample_focus.csv
 !examples/snowflake-export-2026-08.csv
 !examples/snowflake-export-2026-07.csv
+agent-tools/
+.maestro/

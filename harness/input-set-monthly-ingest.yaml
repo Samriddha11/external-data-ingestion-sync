@@ -1,4 +1,5 @@
 # Optional Input Set — reuse from trigger Pipeline Input or link in Trigger settings.
+# Replace YOUR_* placeholders before import.
 inputSet:
   name: CACM Monthly External Ingest
   identifier: cacm_monthly_external_ingest
