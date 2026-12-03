@@ -98,7 +98,7 @@ pipeline:
       value: <+input>.default(main)
     - name: file_store_ref
       type: String
-      description: "Set to august to load CSV from Harness File Store path /cacm-ingest/snowflake-export-2026-08.csv (no S3/AWS needed)"
+      description: "Set to july or august to load CSV from Harness File Store path /cacm-ingest/snowflake-export-2026-07.csv or -08.csv (no S3/AWS needed)"
       required: false
       value: <+input>.default()
     - name: aws_access_key_secret
